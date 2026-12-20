@@ -35,6 +35,11 @@ Phase 4: collision probability
 
 ![Pc overview](pc_overview.png)
 
+Example encounter
+![Encounter animation](encounter.gif)
+
+The highest-probability encounter in this hour: two debris fragments (Cosmos 2251 and Fengyun-1C) are crossing at about 14.8 km/s, with an estimated miss distance of about 0.8 km. At this zoom the objects look like they collide, but the real gap is shown on the right. This is a screening result, not a collision prediction.
+
 Assumptions (not measured): radial and cross-track error 0.3 km; in-track error 1 km plus 1.5 km per day of
 TLE age; combined hard-body radius 10 m; independent Gaussian errors. Results depend strongly on these:
 halving or doubling the radius changes every Pc by a factor of 4, and larger uncertainty lowers the
